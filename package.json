@@ -1,0 +1,9 @@
+{
+  "name": "lofi-streak-card",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "streak": "node scripts/streak.mjs"
+  }
+}
